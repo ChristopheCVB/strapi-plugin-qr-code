@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1](https://github.com/ChristopheCVB/strapi-plugin-qr-code/compare/v1.0.0...v1.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **ci:** use mise and run checks in parallel ([#241](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/241)) ([527fd01](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/527fd01dea57b7ee9917408b4241ab8c94ce5a08))
+* **deps:** bump the npm-minor-patch group across 1 directory with 9 updates ([#251](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/251)) ([fa42ce6](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/fa42ce6d7d2a22179a5e2a1a482b6bfc936a266c))
+* Update dependabot prefixes ([e178e23](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/e178e23ffc43c4108547337d85baf94272bfff8e))
+
 ## [1.0.0](https://github.com/ChristopheCVB/strapi-plugin-qr-code/compare/v0.4.3...v1.0.0) (2026-07-09)
 
 
