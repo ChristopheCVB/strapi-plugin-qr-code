@@ -10,11 +10,14 @@ const configSchema = z.object({
   contentTypes: z.object({
     uid: z.string().min(1),
     populate: z.union([z.string().array(), z.literal('*')]).optional(),
-    computeValue: z.function().args(
-      z.string().min(1),
-      z.union([z.literal('draft'), z.literal('published')]),
-      schemaDocument,
-    ).returns(z.union([z.promise(z.string()), z.string()])),
+    computeValue: z.function({
+      input: [
+        z.string().min(1),
+        z.union([z.literal('draft'), z.literal('published')]),
+        schemaDocument,
+      ],
+      output: z.union([z.promise(z.string()), z.string()]),
+    }),
     features: z.object({
       link: z.boolean().optional(),
       eps: z.boolean().optional(),
