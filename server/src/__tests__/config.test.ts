@@ -2,12 +2,15 @@ import { describe, it, expect } from 'vitest'
 import config from '../config'
 
 describe('QR Code Plugin Config', () => {
-  it('should validate a valid configuration', () => {
+  it.each([
+    { kind: 'synchronous', computeValue: () => 'https://example.com' },
+    { kind: 'asynchronous', computeValue: () => Promise.resolve('https://example.com') },
+  ])('should validate a configuration with a $kind computeValue function', ({ computeValue }) => {
     const validConfig = {
       contentTypes: [
         {
           uid: 'api::page.page',
-          computeValue: (_uid: string, _status: 'draft' | 'published', _document: unknown) => 'https://example.com',
+          computeValue,
         },
       ],
     }
