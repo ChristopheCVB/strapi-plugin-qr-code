@@ -1,0 +1,26 @@
+{
+  "name": "qr-code-playground",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "develop": "strapi develop --no-install-deps",
+    "build": "strapi build",
+    "start": "strapi start",
+    "typecheck": "tsc --noEmit",
+    "smoke": "vitest run --config vitest.smoke.config.ts"
+  },
+  "dependencies": {
+    "@strapi/strapi": "catalog:",
+    "better-sqlite3": "catalog:",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.6",
+    "strapi-plugin-qr-code": "workspace:*",
+    "styled-components": "6.7.0"
+  },
+  "devDependencies": {
+    "@strapi/typescript-utils": "catalog:",
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

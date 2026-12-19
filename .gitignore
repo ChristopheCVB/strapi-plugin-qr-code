@@ -91,8 +91,11 @@ nbproject
 # Strapi
 ############################
 
-public/uploads/*
-!public/uploads/.gitkeep
+.strapi
+.strapi-updater.json
+/playground/types/generated/
+**/public/uploads/*
+!**/public/uploads/.gitkeep
 
 
 ############################
