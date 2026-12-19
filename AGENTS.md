@@ -34,3 +34,17 @@ Vitest runs in Node and discovers `server/src/__tests__/**/*.test.ts`. Use descr
 ## Commit & Pull Request Guidelines
 
 Use Conventional Commits, matching history: `feat: ...`, `fix(ci): ...`, or `chore(deps): ...`. Target `main`. Describe the problem, resulting behavior, related issues, and validation performed; include screenshots for UI changes. Update README configuration examples when behavior changes. Before submitting, run both typechecks, lint, tests, build, and verify, matching CI.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues for `ChristopheCVB/strapi-plugin-qr-code`. See [the issue tracker guide](docs/agents/issue-tracker.md).
+
+### Triage labels
+
+Use the five default Matt Pocock triage labels. See [the label mapping](docs/agents/triage-labels.md).
+
+### Domain docs
+
+This repository uses a single domain context with a root `GLOSSARY.md` and ADRs in `docs/adr/`. See [the domain docs guide](docs/agents/domain.md).
