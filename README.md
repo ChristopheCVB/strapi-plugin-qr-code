@@ -46,7 +46,7 @@ This configuration allows you to define a computeValue for content-types associa
 
 ```typescript
 // config/plugins.ts
-import type { Config as QRCodeConfig } from 'strapi-plugin-qr-code/dist/server/src/config'
+import type { Config as QRCodeConfig } from 'strapi-plugin-qr-code/strapi-server'
 
 export default () => ({
   'qr-code': {
@@ -83,6 +83,8 @@ pnpm install --frozen-lockfile
 
 Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
 
+The repository includes a private [Strapi playground](playground/README.md) with SQLite and a Page collection for trying the QR code panel. After the one-time local environment setup, run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin>. Plugin edits trigger a rebuild and restart.
+
 ```sh
 pnpm typecheck:front
 pnpm typecheck:back
@@ -92,4 +94,4 @@ pnpm build
 pnpm verify
 ```
 
-Pull requests and releases share CI: setup, parallel typecheck/lint/test jobs, then build and verify. The release job installs dependencies, builds, verifies, and publishes as before.
+Pull requests and releases share CI, which runs the plugin checks and builds, typechecks, and smoke-tests the playground. The release job installs dependencies, builds, verifies, and publishes the plugin.

@@ -1,16 +1,24 @@
+packages:
+  - playground
+
+catalog:
+  '@strapi/content-manager': 5.67.0
+  '@strapi/design-system': ^2.6.0
+  '@strapi/icons': ^2.6.0
+  '@strapi/sdk-plugin': ^6.1.1
+  '@strapi/strapi': 5.67.0
+  '@strapi/typescript-utils': 5.67.0
+  '@types/node': 22.20.0
+  better-sqlite3: 13.2.0
+  react: 18.3.1
+  react-dom: 18.3.1
+  react-router-dom: 6.30.6
+  styled-components: 6.7.0
+  typescript: 5.9.3
+
 allowBuilds:
   '@swc/core': true
+  better-sqlite3: true
   core-js-pure: true
   esbuild: true
   sharp: true
-minimumReleaseAgeExclude:
-  - '@strapi/content-manager@5.50.1'
-  - '@strapi/database@5.50.1'
-  - '@strapi/design-system@2.2.2'
-  - '@strapi/icons@2.2.2'
-  - '@strapi/logger@5.50.1'
-  - '@strapi/permissions@5.50.1'
-  - '@strapi/types@5.50.1'
-  - '@strapi/typescript-utils@5.50.1'
-  - '@strapi/ui-primitives@2.2.2'
-  - '@strapi/utils@5.50.1'
