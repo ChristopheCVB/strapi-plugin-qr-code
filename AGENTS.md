@@ -12,7 +12,7 @@ This package provides a QR code panel for Strapi v5 content entries.
 
 ## Build, Test, and Development Commands
 
-Use Node 22 (minimum `22.22.1`) and the pnpm version pinned in `package.json`. Initialize with `mise trust`, `mise install`, and `pnpm install --frozen-lockfile`.
+Use the Node version pinned in `devEngines.runtime` and the pnpm version pinned in `package.json`. Initialize with `mise trust`, `mise install`, and `pnpm install --frozen-lockfile`. Mise enables Corepack to select pnpm.
 
 - `pnpm watch`: rebuild the plugin during development.
 - `pnpm watch:link`: watch with the Strapi SDK's linking workflow for a consuming application.
@@ -33,7 +33,7 @@ Vitest runs in Node and discovers `server/src/__tests__/**/*.test.ts`. Use descr
 
 ## Commit & Pull Request Guidelines
 
-Use Conventional Commits, matching history: `feat: ...`, `fix(ci): ...`, or `chore(deps): ...`. Target `main`. Describe the problem, resulting behavior, related issues, and validation performed; include screenshots for UI changes. Update README configuration examples when behavior changes. Before submitting, run both typechecks, lint, tests, build, and verify, matching CI.
+Use Conventional Commits, matching history: `feat: ...`, `fix(ci): ...`, or `chore(deps): ...`. Target `main`. Describe the problem, resulting behavior, related issues, and validation performed; include screenshots for UI changes. Update README configuration examples when behavior changes. Before submitting, run both plugin typechecks, lint, tests, build, and verify, then run the playground build, typecheck, and smoke test against that plugin build.
 
 ## Agent skills
 

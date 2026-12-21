@@ -81,7 +81,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
+The plugin requires Node 22.0.0 or later and a compatible Strapi v5 release. For development and CI, mise installs the Node version pinned in `devEngines.runtime` and enables Corepack to use the pnpm version pinned in `package.json`.
 
 The repository includes a private [Strapi playground](playground/README.md) with SQLite and a Page collection for trying the QR code panel. After the one-time local environment setup, run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin>. Plugin edits trigger a rebuild and restart.
 
@@ -92,6 +92,11 @@ pnpm lint
 pnpm test --run
 pnpm build
 pnpm verify
+pnpm --dir playground build
+pnpm typecheck:playground
+pnpm playground:smoke
 ```
 
-Pull requests and releases share CI, which runs the plugin checks and builds, typechecks, and smoke-tests the playground. The release job installs dependencies, builds, verifies, and publishes the plugin.
+Pull requests and releases share CI. After setup, lint, typechecking, and server tests run in parallel. Once they pass, one job builds and verifies the plugin and uses that build for the playground build, typecheck, and smoke test. The `ci / validate` check requires every CI job to succeed.
+
+CI caches mise tools and the pnpm store. The npm publishing job uses the same setup with both caches disabled, then builds, verifies, and publishes to the npm registry using OIDC trusted publishing. Manual releases must target a Git tag.
