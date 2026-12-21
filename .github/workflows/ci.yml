@@ -45,24 +45,29 @@ jobs:
   build:
     needs: [typecheck, lint, test]
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/setup
-      - name: Build
-        run: pnpm build
-      - name: Verify
-        run: pnpm verify
-
-  playground:
-    needs: setup
-    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Build playground and plugin
-        run: pnpm playground:build
+      - name: Build plugin
+        run: pnpm build
+      - name: Verify plugin
+        run: pnpm verify
+      - name: Build playground
+        run: pnpm --dir playground build
       - name: Type check playground
         run: pnpm typecheck:playground
       - name: Boot and check playground
         run: pnpm playground:smoke
+
+  validate:
+    if: ${{ always() }}
+    needs: [setup, typecheck, lint, test, build]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check CI job results
+        env:
+          CI_RESULTS: ${{ toJSON(needs) }}
+        run: |
+          jq -r 'to_entries[] | "\(.key) \(.value.result)"' <<< "$CI_RESULTS"
+          jq -e 'all(.[]; .result == "success")' <<< "$CI_RESULTS" > /dev/null
