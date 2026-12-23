@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.1](https://github.com/ChristopheCVB/strapi-plugin-qr-code/compare/v1.0.0...v1.0.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **ci:** use mise and run checks in parallel ([#241](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/241)) ([527fd01](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/527fd01dea57b7ee9917408b4241ab8c94ce5a08))
+* **ci:** use mise for npm releases ([#262](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/262)) ([022bffb](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/022bffbd2956cdf4b585c51856c3b5953caf1e25))
+* **deps:** bump the npm-minor-patch group across 1 directory with 9 updates ([#251](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/251)) ([fa42ce6](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/fa42ce6d7d2a22179a5e2a1a482b6bfc936a266c))
+* **deps:** bump zod from 3.25.76 to 4.6.7 ([#242](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/242)) ([621ccd6](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/621ccd68a125a307e89a4410d0781634a3ed65e5))
+* **deps:** remove unused react-intl dependency ([#259](https://github.com/ChristopheCVB/strapi-plugin-qr-code/issues/259)) ([791c7ef](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/791c7ef9217c977b549499aba81010343a772f23))
+* Update dependabot prefixes ([e178e23](https://github.com/ChristopheCVB/strapi-plugin-qr-code/commit/e178e23ffc43c4108547337d85baf94272bfff8e))
+
 ## [1.0.0](https://github.com/ChristopheCVB/strapi-plugin-qr-code/compare/v0.4.3...v1.0.0) (2026-07-09)
 
 
