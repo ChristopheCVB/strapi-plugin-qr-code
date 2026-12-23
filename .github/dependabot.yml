@@ -32,6 +32,10 @@ updates:
         update-types: ["version-update:semver-major"]
 
     groups:
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/coverage-v8"
       npm-minor-patch:
         patterns:
           - "*"
