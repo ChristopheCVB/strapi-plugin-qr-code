@@ -90,7 +90,7 @@
     "@strapi/sdk-plugin": "catalog:",
     "@strapi/strapi": "catalog:",
     "@strapi/typescript-utils": "catalog:",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/koa": "^2.15.0",
     "@types/node": "catalog:",
     "@types/qrcode": "^1.5.6",
