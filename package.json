@@ -107,7 +107,7 @@
     "styled-components": "catalog:",
     "typescript": "catalog:",
     "typescript-eslint": "^8.63.0",
-    "vitest": "^4.1.10"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@strapi/strapi": "^5.38.0",
